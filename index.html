@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virasat-Vigyan | Innovation Showcase</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: white;
+            overflow-x: hidden;
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #ff0080, #7928ca, #0070f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(121, 40, 202, 0.3), transparent), radial-gradient(circle at bottom left, rgba(255, 0, 128, 0.2), transparent);
+        }
+        
+        .nav-blur {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: saturate(180%) blur(10px);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border-color: rgba(255, 0, 128, 0.4);
+        }
+        /* Custom Scrollbar */
+        
+         ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+         ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        
+         ::-webkit-scrollbar-thumb {
+            background: #7928ca;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="fixed w-full z-50 nav-blur border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter flex items-center gap-2">
+                <i data-lucide="landmark" class="text-pink-500"></i>
+                <span>Virasat-<span class="text-pink-500">Vigyan</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-pink-500 transition">Home</a>
+                <a href="#about" class="hover:text-pink-500 transition">About</a>
+                <a href="#themes" class="hover:text-pink-500 transition">Themes</a>
+                <a href="#projects" class="hover:text-pink-500 transition">Showcase</a>
+                <a href="#contact" class="bg-pink-600 px-5 py-2 rounded-full hover:bg-pink-700 transition text-white">Get Involved</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 hero-bg relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-purple-600 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+            <div class="absolute bottom-20 right-10 w-72 h-72 bg-pink-600 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+        </div>
+
+        <div class="text-center z-10 px-6" data-aos="zoom-out" data-aos-duration="1000">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 tracking-tight">
+                Virasat <span class="gradient-text">Vigyan</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                Where Ancient Legacy Meets Future Technology. A platform where student brilliance solves national priorities.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#projects" class="px-8 py-4 bg-white text-slate-900 font-bold rounded-full hover:scale-105 transition shadow-xl">
+                    Explore Projects
+                </a>
+                <a href="#themes" class="px-8 py-4 glass font-bold rounded-full hover:bg-white/10 transition">
+                    View Themes
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-bold mb-6">Bridging <span class="text-purple-500">Generations</span></h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                    Virasat-Vigyan is a premier innovation event designed to bridge the gap between cultural heritage and real-world challenges. We empower students to tackle national priorities through design, technology, and research.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass p-4 rounded-xl">
+                        <i data-lucide="lightbulb" class="text-yellow-400 mb-2"></i>
+                        <h4 class="font-bold">Creativity</h4>
+                    </div>
+                    <div class="glass p-4 rounded-xl">
+                        <i data-lucide="cpu" class="text-blue-400 mb-2"></i>
+                        <h4 class="font-bold">Innovation</h4>
+                    </div>
+                    <div class="glass p-4 rounded-xl">
+                        <i data-lucide="search" class="text-green-400 mb-2"></i>
+                        <h4 class="font-bold">Research</h4>
+                    </div>
+                    <div class="glass p-4 rounded-xl">
+                        <i data-lucide="shield-check" class="text-purple-400 mb-2"></i>
+                        <h4 class="font-bold">Protection</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800" alt="Tech" class="rounded-3xl shadow-2xl">
+                <div class="absolute -bottom-6 -right-6 glass p-6 rounded-2xl hidden md:block">
+                    <p class="text-3xl font-bold text-pink-500">500+</p>
+                    <p class="text-sm text-gray-300">Active Participants</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="themes" class="py-24 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Core Focus Themes</h2>
+                <p class="text-gray-400">Aligning student innovation with national growth</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="glass p-8 rounded-3xl card-hover transition-all duration-300 group" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-pink-500/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-pink-500 transition">
+                        <i data-lucide="landmark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">National Heritage</h3>
+                    <p class="text-gray-400 text-sm">Preserving and digitizing our cultural legacy through modern tech.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-500 transition">
+                        <i data-lucide="factory"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Industrial Growth</h3>
+                    <p class="text-gray-400 text-sm">Innovations in manufacturing and smart supply chain systems.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-purple-500/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-500 transition">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Digital India</h3>
+                    <p class="text-gray-400 text-sm">Building software solutions for a connected and paperless society.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover transition-all duration-300 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-green-500/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-500 transition">
+                        <i data-lucide="leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Sustainable Future</h3>
+                    <p class="text-gray-400 text-sm">Green energy and eco-friendly waste management solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-4">Innovation Showcase</h2>
+                <p class="text-gray-400">Glimpse into the projects shaping our future</p>
+            </div>
+            <button class="text-pink-500 font-bold hover:underline">View All Projects →</button>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden rounded-3xl glass" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Project">
+                <div class="p-6">
+                    <span class="text-xs font-bold px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full">Digital India</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Heritage AR Guide</h3>
+                    <p class="text-gray-400 text-sm">Interactive AR systems for exploring historical sites.</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Project">
+                <div class="p-6">
+                    <span class="text-xs font-bold px-3 py-1 bg-green-500/20 text-green-400 rounded-full">Sustainable Future</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Eco-Crafts Portal</h3>
+                    <p class="text-gray-400 text-sm">Sustainably sourcing and selling traditional handicrafts.</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Project">
+                <div class="p-6">
+                    <span class="text-xs font-bold px-3 py-1 bg-pink-500/20 text-pink-400 rounded-full">Industrial Growth</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Textile Automation</h3>
+                    <p class="text-gray-400 text-sm">Optimizing traditional looms with IoT technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 text-center glass p-12 rounded-[3rem]" data-aos="zoom-in">
+            <h2 class="text-4xl font-bold mb-4">Submit Your <span class="text-pink-500">Innovation</span></h2>
+            <p class="text-gray-400 mb-10">Bring your idea to Virasat-Vigyan and join the revolution.</p>
+
+            <form class="grid md:grid-cols-2 gap-6 text-left" onsubmit="event.preventDefault(); alert('Demo: Idea Submitted!');">
+                <div>
+                    <label class="block text-sm font-medium mb-2">Project Name</label>
+                    <input type="text" class="w-full bg-slate-800 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-pink-500 transition text-white" placeholder="Enter name">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2 text-white">Theme</label>
+                    <select class="w-full bg-slate-800 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-pink-500 transition text-white">
+                        <option>National Heritage</option>
+                        <option>Sustainable Future</option>
+                        <option>Industrial Growth</option>
+                        <option>Digital India</option>
+                    </select>
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-medium mb-2 text-white">Short Pitch</label>
+                    <textarea rows="4" class="w-full bg-slate-800 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-pink-500 transition text-white" placeholder="Describe your innovation..."></textarea>
+                </div>
+                <div class="md:col-span-2 text-center">
+                    <button class="px-12 py-4 bg-pink-600 rounded-full font-bold hover:bg-pink-700 transition shadow-lg shadow-pink-500/20 text-white">
+                        Submit Your Idea
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-bold">Virasat-<span class="text-pink-500">Vigyan</span></div>
+            <div class="flex space-x-6 text-gray-400">
+                <a href="#" class="hover:text-pink-500 transition"><i data-lucide="github"></i></a>
+                <a href="#" class="hover:text-pink-500 transition"><i data-lucide="twitter"></i></a>
+                <a href="#" class="hover:text-pink-500 transition"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="hover:text-pink-500 transition"><i data-lucide="instagram"></i></a>
+            </div>
+            <p class="text-sm text-gray-500">© 2026 Virasat-Vigyan Innovation Event. Demo Project.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+            } else {
+                nav.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+
+</html>
